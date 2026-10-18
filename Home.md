@@ -9,8 +9,8 @@
 
 | Версия | Урок | Тема |
 |---|---|---|
-| 0.0.1 | [Каркас приложения](v0.0.1-skeleton) | цикл `while`, список задач |
-| 0.0.2 | [Ввод задач](v0.0.2-input) | `input()`, проверки |
+| 0.0.1 | [Каркас приложения](https://github.com/Gabryelf/Python-Lerning-Course/wiki/v0.0.1‐skeleton) | цикл `while`, список задач |
+| 0.0.2 | [Ввод задач](https://github.com/Gabryelf/Python-Lerning-Course/wiki/v0.0.2‐input) | `input()`, проверки |
 | 0.0.3 | [Функции цикла](v0.0.3-functions) | `def`, `show_collection` |
 | 0.0.4 | [Проверки и подтверждения](v0.0.4-confirm) | `check_confirm`, Y/N |
 | 0.0.5 | [Файловые сохранения](v0.0.5-storage) | `open`, `with`, `readlines` |
